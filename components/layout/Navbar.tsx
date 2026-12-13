@@ -8,7 +8,6 @@ import { useActiveSection } from "@/hooks/useActiveSection";
 import { useScrollProgress } from "@/hooks/useScrollProgress";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
-import { MusicToggle } from "@/components/ui/MusicToggle";
 import { CommandPalette } from "@/components/ui/CommandPalette";
 
 export function Navbar() {
@@ -55,7 +54,7 @@ export function Navbar() {
                   {activeId === link.id && (
                     <motion.span
                       layoutId="nav-pill"
-                      className="absolute inset-0 rounded-full bg-white/[0.06] ring-1 ring-white/10"
+                      className="absolute inset-0 rounded-full bg-white/6 ring-1 ring-white/10"
                       transition={{ type: "spring", stiffness: 380, damping: 32 }}
                     />
                   )}
